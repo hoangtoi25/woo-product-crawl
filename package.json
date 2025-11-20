@@ -1,0 +1,28 @@
+{
+  "name": "woo-product-crawl",
+  "version": "1.0.0",
+  "description": "Simple WooCommerce product crawler",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "crawl": "node src/index.js",
+    "crawl:file": "node src/crawlFromFile.js",
+    "publish:file": "node src/publishFromFile.js"
+  },
+  "keywords": [
+    "woocommerce",
+    "crawler",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@woocommerce/woocommerce-rest-api": "^1.0.2",
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3"
+  }
+}
